@@ -1,0 +1,1 @@
+The standard user interface is Web based.
